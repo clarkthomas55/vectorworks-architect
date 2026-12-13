@@ -123,3 +123,4 @@ Worksheets recalculate on command; use **Worksheet > Recalculate** or set automa
 Vectorworks and Vectorworks Architect are trademarks of Vectorworks, Inc. This page provides workflow guidance for Windows users and is not affiliated with or endorsed by Vectorworks, Inc.
 
 <!-- m:e38dba93aa -->
+
